@@ -35,8 +35,8 @@
     "@infisical/cli": "latest",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
-    "turbo": "^2.7.3",
-    "ultracite": "7.0.11",
+    "turbo": "^2.7.5",
+    "ultracite": "7.0.12",
     "vitest": "catalog:"
   }
 }
