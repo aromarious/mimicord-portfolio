@@ -59,7 +59,7 @@
     "@vitest/coverage-v8": "^4.0.16",
     "autoprefixer": "catalog:",
     "dotenv": "^17.2.3",
-    "eslint": "^9.15.0",
+    "eslint": "^10.0.0",
     "postcss": "catalog:",
     "postgres": "^3.4.7",
     "tailwindcss": "catalog:",
